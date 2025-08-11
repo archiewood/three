@@ -1,6 +1,6 @@
 ---
 name: Home
-assetId: 46893645-46a6-4e2d-a501-3813ade7ba7d
+assetId: 580c371b-1320-47ca-b0ee-6cc66db7bb37
 type: page
 cards: false
 page_width: article
